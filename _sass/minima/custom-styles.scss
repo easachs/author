@@ -3,6 +3,7 @@
 .signature {
   width: 180px;
   height: auto;
+  mix-blend-mode: multiply;
 }
 
 .carousel {
@@ -99,11 +100,29 @@
   gap: 1rem;
 }
 
+.book-entry--featured {
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid #d8d9cc;
+  background-color: #eeeee4;
+}
+
+.book-feature-label {
+  margin-bottom: 0.4rem;
+  color: #545946;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
 .book-cover {
   width: 150px;
   height: auto;
   flex-shrink: 0;
   border-radius: 4px;
+
+  @media (max-width: 480px) {
+    width: 85px;
+  }
 }
 
 .book-details {
