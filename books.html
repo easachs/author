@@ -3,10 +3,17 @@ layout: page
 title: Books
 ---
 
-{% for book in site.books %}
-  <div class="book-entry">
+{% assign featured = site.books | where: 'slug', site.featured_book %}
+{% assign other_books = site.books | where_exp: 'book', 'book.slug != site.featured_book' %}
+{% assign books = featured | concat: other_books %}
+
+{% for book in books %}
+  {% assign is_featured = false %}
+  {% if book.slug == site.featured_book %}{% assign is_featured = true %}{% endif %}
+  <div class="book-entry{% if is_featured %} book-entry--featured{% endif %}">
     <img class="book-cover" src="{{ book.cover | relative_url }}" alt="{{ book.title }}">
     <div class="book-details">
+      {% if is_featured %}<p class="book-feature-label">Featured book</p>{% endif %}
       <h3><a href="{{ book.url | relative_url }}">{{ book.title }}</a></h3>
       <p>{{ book.description }}</p>
       {% for link in book.buy_links %}

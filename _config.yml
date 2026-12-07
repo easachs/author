@@ -11,6 +11,8 @@ url: "https://easachs.github.io"
 twitter_username: DailyHemingway
 instagram_username: earnest.hemingway
 
+featured_book: the-old-man-and-the-sea
+
 # Build settings
 theme: minima
 plugins:
