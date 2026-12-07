@@ -1,10 +1,22 @@
 <header class="site-header">
-  <div class="wrapper header-row">
-    <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.author.name | default: site.title | escape }}</a>
-    <nav class="primary-nav" aria-label="Primary">
-      {% for item in site.nav %}
-        <a href="{{ item.path | relative_url }}"{% if page.url == item.path %} aria-current="page"{% endif %}>{{ item.label | escape }}</a>
-      {% endfor %}
+
+  <div class="wrapper">
+    {%- assign default_paths = site.pages | map: "path" -%}
+    {%- assign page_paths = site.minima.nav_pages | default: default_paths -%}
+    {%- assign page_titles = site.pages | map: 'title' | compact %}
+    <a href="{{ '/' | relative_url }}">
+      <img src="{{ site.baseurl }}/assets/images/base/signature.png" alt="Signature" class="signature">
+    </a>
+
+    {%- unless page_titles == empty %}
+    <nav class="site-nav">
+      <input type="checkbox" id="nav-trigger" />
+      <label for="nav-trigger">
+        <span class="menu-icon"></span>
+      </label>
+
+      {% include nav-items.html paths = page_paths %}
     </nav>
+    {%- endunless %}
   </div>
 </header>

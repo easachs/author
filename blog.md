@@ -1,6 +1,4 @@
 ---
 layout: blog
-title: Journal
+title: Blog
 ---
-
-{% if site.demo %}<p>Sample reading notes for the author website demo.</p>{% endif %}

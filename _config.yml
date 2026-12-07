@@ -1,35 +1,24 @@
-title: Ernest Hemingway
-description: A selection of novels, short fiction, and writing about Ernest Hemingway.
-baseurl: "/author"
-url: "https://www.easachs.com"
+title: Author Template
 
 author:
   name: Ernest Hemingway
-  portrait: /assets/images/about/headshot.jpg
-  # email: hello@example.com
+  email: hemingway@example.com
 
-featured_book: the-old-man-and-the-sea
-demo: true
-# contact_form_url: https://your-form-provider.example/endpoint
-# google_analytics: G-XXXXXXXXXX
+description: >-
+  There is nothing to writing. All you do is sit down at a typewriter and bleed.
+baseurl: "/author"
+url: "https://easachs.github.io"
+twitter_username: DailyHemingway
+instagram_username: earnest.hemingway
 
+# Build settings
 theme: minima
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
-
-nav:
-  - path: /books.html
-    label: Books
-  - path: /about
-    label: About
-  - path: /blog.html
-    label: Journal
-  - path: /press.html
-    label: Press
-  - path: /contact.html
-    label: Contact
+minima:
+  hide_site_feed_link: true
 
 collections:
   posts:
@@ -38,3 +27,5 @@ collections:
   books:
     output: true
     permalink: /books/:name/
+
+google_analytics: "G-RS80H21YWV"

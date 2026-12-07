@@ -4,12 +4,29 @@ title: About
 permalink: /about
 ---
 
-{% if site.author.portrait %}
-<img src="{{ site.author.portrait | relative_url }}" class="headshot" alt="{{ site.author.name | escape }}">
-{% endif %}
+<div class="about">
+  <div class="bio">
+    <img src="{{ site.baseurl }}/assets/images/about/headshot.jpg" class="headshot" alt="Ernest Hemingway">
 
-Ernest Hemingway was an American novelist and short-story writer. His fiction follows expatriates, soldiers, and people at work, often leaving their hardest decisions to be inferred from what they say and do.
+    <p>I was born in Oak Park, Illinois, in 1899, a town of broad lawns and narrow minds. I learned early to listen more than I spoke, to write what I knew, and to cut the fat off every sentence. I never wrote to please people. I wrote to tell the truth the best I could.</p>
 
-His books include *The Sun Also Rises*, *A Farewell to Arms*, *For Whom the Bell Tolls*, and *The Old Man and the Sea*. He was awarded the Pulitzer Prize for Fiction in 1953 and the Nobel Prize in Literature in 1954.
+    <p>I served as an ambulance driver in the Great War, lived in Paris among the lost generation, and found stories in bullfights, bars, battlefields, and boats. I fished the Gulf Stream, ran with the bulls in Pamplona, and hunted lions in East Africa. I wrote about all of it, but never everything.</p>
 
-[Explore the books]({{ '/books.html' | relative_url }})
+    <p>The novels came like storms - among them <i>The Sun Also Rises</i>, <i>A Farewell to Arms</i>, <i>For Whom the Bell Tolls</i>, and <i>The Old Man and the Sea</i>. I wrote them in cafes and cabins, longhand, typewriter, whiskey nearby. People say my style is simple. It isn't. It’s honest. And it cost me.</p>
+
+    <p>If you're here, you're looking for something - maybe the same things I looked for: grace under pressure, beauty in pain, a sentence true enough to stand on its own. If you find it, write it down.</p>
+  </div>
+</div>
+
+<p class="subheader"><b>Awards</b></p>
+
+<div class="awards">
+  <div class="award">
+    <img src="{{ site.baseurl }}/assets/images/about/pulitzer.png" class="award-img" alt="Pulitzer Prize">
+    <div class="award-title">Pulitzer Prize for Fiction (1953)</div>
+  </div>
+  <div class="award">
+    <img src="{{ site.baseurl }}/assets/images/about/nobel.png" class="award-img" alt="Nobel Prize">
+    <div class="award-title">Nobel Prize in Literature (1954)</div>
+  </div>
+</div>

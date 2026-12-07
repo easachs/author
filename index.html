@@ -1,46 +1,14 @@
 ---
 layout: base
 ---
-{% assign book = site.books | where: 'slug', site.featured_book | first %}
-{% unless book %}{% assign book = site.books | first %}{% endunless %}
-{% if book %}
-<section class="book-feature" aria-labelledby="feature-title">
-  <div>
-    <p class="eyebrow">Featured book</p>
-    <h1 id="feature-title">{{ book.title | escape }}</h1>
-    <p class="feature-description">{{ book.description | escape }}</p>
-    <div class="actions">
-      <a class="button" href="{{ book.url | relative_url }}">Explore the book</a>
-      <a href="{{ '/books.html' | relative_url }}">Browse all books</a>
-    </div>
-  </div>
-  {% if book.cover %}
-    <img src="{{ book.cover | relative_url }}" alt="Cover of {{ book.title | escape }}" class="featured-cover">
-  {% endif %}
-</section>
-{% else %}
-<h1>{{ site.author.name | default: site.title | escape }}</h1>
-<p>{{ site.description | escape }}</p>
-{% endif %}
 
-{% if site.description or site.author.portrait %}
-<section class="author-intro" aria-labelledby="author-title">
-  {% if site.author.portrait %}
-    <img src="{{ site.author.portrait | relative_url }}" alt="{{ site.author.name | escape }}" loading="lazy">
-  {% endif %}
-  <div>
-    <h2 id="author-title">About the author</h2>
-    <p>{{ site.description | escape }}</p>
-    <a href="{{ '/about' | relative_url }}">Read the biography</a>
+<div class="carousel">
+  <img class="carousel-image active" src="assets/images/carousel/01.jpg" alt="Ernest Hemingway">
+  <img class="carousel-image" src="assets/images/carousel/02.jpg" alt="Ernest Hemingway">
+  <img class="carousel-image" src="assets/images/carousel/03.jpg" alt="Ernest Hemingway">
+  <img class="carousel-image" src="assets/images/carousel/04.jpg" alt="Ernest Hemingway">
+  <div class="dots" id="dots-container">
   </div>
-</section>
-{% endif %}
+</div>
 
-{% assign latest = site.posts | first %}
-{% if latest %}
-<section class="journal-preview" aria-labelledby="journal-title">
-  <h2 id="journal-title">From the journal</h2>
-  <p><a href="{{ latest.url | relative_url }}">{{ latest.title | escape }}</a></p>
-  {% if latest.description %}<p>{{ latest.description | escape }}</p>{% endif %}
-</section>
-{% endif %}
+<script src="{{ '/assets/js/carousel.js' | relative_url }}"></script>
