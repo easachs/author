@@ -9,8 +9,6 @@ buy_links:
     url: https://a.co/d/2ln2Zgp
   - name: Goodreads
     url: https://www.goodreads.com/book/show/10799.A_Farewell_to_Arms
-  - name: Gutenberg
-    url: https://www.gutenberg.org/ebooks/75201
 layout: book
 ---
 
