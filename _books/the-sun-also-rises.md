@@ -1,7 +1,7 @@
 ---
 title: "The Sun Also Rises"
 cover: /assets/images/books/sun-rises.jpg
-description: "The post-war generation’s search for meaning, with love and wine."
+description: "American and British expatriates travel from Paris to Pamplona for the fiesta."
 genre: Literary Fiction
 year: 1926
 buy_links:
@@ -12,4 +12,4 @@ buy_links:
 layout: book
 ---
 
-This one came out of the cafés of Paris, the bullrings of Pamplona, and the hollow spaces left by war. Jake Barnes and his friends - artists, drunks, lovers - drift across Europe in search of something solid. They find fiestas, fights, and brief flashes of honesty. It’s about how people survive without knowing why, and about what it means to be a man when the war has already taken your manhood.
+Jake Barnes and his friends move from cafés in Paris to a fishing trip in Spain and then to the bullfights in Pamplona. The journey brings the group together long enough for its alliances to change.

@@ -1,11 +1,11 @@
 ---
 title: "The Old Man and the Sea"
 cover: /assets/images/books/old-man.jpg
-description: "A tale of endurance, isolation, and the battle between man and nature."
+description: "An aging Cuban fisherman hooks a marlin far from shore and has to bring it home alone."
 genre: Literary Fiction
 year: 1952
 awards:
-  - Putlizer Prize for Fiction (1953)
+  - Pulitzer Prize for Fiction (1953)
 buy_links:
   - name: Amazon
     url: https://a.co/d/8hxA6yh
@@ -14,4 +14,4 @@ buy_links:
 layout: book
 ---
 
-An old fisherman goes out to sea and hooks the greatest catch of his life - a giant marlin. What follows is a struggle not just between man and beast, but between purpose and futility, dignity and defeat. The ocean doesn't lie, and neither does age. This is a story of a man alone, doing the one thing he knows how to do, one last time.
+After a long run without a catch, Santiago rows into the Gulf Stream. The fish he hooks carries him farther from land than he planned. What he brings back will depend as much on the current as on the line.

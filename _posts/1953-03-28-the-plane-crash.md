@@ -1,14 +1,9 @@
 ---
 layout: post
+description: "A reading note on the distance between a headline and a person’s account."
 title:  "The Plane Crash"
 date:   1953-03-28 19:30:00 -0600
 categories: blog life travel
 ---
 
-They thought I was dead. The papers said so. Twice.
-
-We were flying over the Nile in a little plane, looking for elephants. Something went wrong - wires, wings, God knows. We came down hard. Then the rescue plane caught fire the next day. I carried a bottle of gin out of the wreckage and my wife’s purse. Everything else burned.
-
-I remember thinking, this is how it ends. Not with a story or a bullet or a bull, but a broken body in the grass, far from the sea. But it didn’t end.
-
-You live through something like that and your bones feel heavier afterward. But your sentences get leaner. You stop wasting time.
+A headline compresses an event to a few facts. A story can begin with the detail the headline dropped, such as what a character still has in their hand when they reach safety. The same event can feel very different at that distance.

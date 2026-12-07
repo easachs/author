@@ -3,14 +3,22 @@ layout: page
 title: Contact
 ---
 
-<form action="https://formkeep.com/f/fc7746760171" method="POST" accept-charset="UTF-8" enctype="multipart/form-data"
-  class="contact">
-
-  <label for="email">Email <span>*</span></label>
-  <input type="email" id="email" name="email" required>
-
-  <label for="message">Message <span>*</span></label>
-  <textarea id="message" name="message" rows="6" required></textarea>
-
-  <button type="submit">Send</button>
-</form>
+{% if site.demo %}
+  <p>This is a demonstration of an author website. In a live site, this page can collect requests about events, interviews, and rights.</p>
+{% elsif site.contact_form_url or site.author.email %}
+  <p>For event invitations, interviews, and rights inquiries, send a note with a few details.</p>
+  {% if site.contact_form_url %}
+    <form class="contact" action="{{ site.contact_form_url | escape }}" method="post">
+      <label for="email">Your email</label>
+      <input type="email" id="email" name="email" autocomplete="email" required>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+      <button type="submit" class="button">Send message</button>
+    </form>
+  {% endif %}
+  {% if site.author.email %}
+    <p>Email <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a>.</p>
+  {% endif %}
+{% else %}
+  <p>Contact information is currently unavailable.</p>
+{% endif %}

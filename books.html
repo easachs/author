@@ -2,20 +2,18 @@
 layout: page
 title: Books
 ---
-
-{% for book in site.books %}
-  <div class="book-entry">
-    <img class="book-cover" src="{{ book.cover | relative_url }}" alt="{{ book.title }}">
-    <div class="book-details">
-      <h3><a href="{{ book.url | relative_url }}">{{ book.title }}</a></h3>
-      <p>{{ book.description }}</p>
-      {% for link in book.buy_links %}
-        <p><a href="{{ link.url }}">{{ link.name }}</a></p>
-      {% endfor %}
-    </div>
-  </div>
-
-  {% unless forloop.last %}
-  <hr>
-  {% endunless %}
-{% endfor %}
+<div class="book-grid">
+  {% assign books = site.books | sort: 'year' | reverse %}
+  {% for book in books %}
+    <article class="catalogue-entry">
+      {% if book.cover %}
+        <a class="cover-frame" href="{{ book.url | relative_url }}" aria-label="Explore {{ book.title | escape }}">
+          <img src="{{ book.cover | relative_url }}" alt="" loading="lazy">
+        </a>
+      {% endif %}
+      {% if book.year %}<p class="eyebrow">{{ book.year }}</p>{% endif %}
+      <h2><a href="{{ book.url | relative_url }}">{{ book.title | escape }}</a></h2>
+      <p>{{ book.description | escape }}</p>
+    </article>
+  {% endfor %}
+</div>
